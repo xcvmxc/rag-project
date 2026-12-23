@@ -28,8 +28,8 @@
 - Корпус: 3546 документов, 419 288 токенов.
 - Золотой набор: 50 вопросов — 15 фактических, 15 составных, 10 абстрактных, 10 негативных.
 - Разбиение: validation — 35 вопросов, test — 15.
-- Baseline без RAG на validation: средний балл 0,49, доля полностью верных ответов 0,20.
-- Блокнот в Colab: https://colab.research.google.com/drive/1t3N_VKBVJXG5ng9scaM3RXy57Bo8TGMF
+- Baseline без RAG на validation: средний балл 0,49, доля полностью верных ответов 0,20. По моей разметке — 0,27 и 0,17.
+- Блокнот в Colab: https://colab.research.google.com/drive/1d00KvwSDjtEji0Gn90rBON8Rwg4KrKiP
 
 ## Структура
 
@@ -38,4 +38,5 @@ notebooks/      блокноты контрольных точек
 data/sample/    выборка корпуса: 30 документов
 golden/         золотой набор: validation, test и отклонённые вопросы
 reports/        сводка EDA, журнал генерации, кандидаты и baseline
+requirements.txt  версии пакетов из запуска в Colab
 ```
