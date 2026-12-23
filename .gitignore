@@ -1,0 +1,12 @@
+# полный корпус и сырой экспорт не идут в репозиторий
+result.json
+corpus_raw.jsonl
+
+# ключи
+.env
+*.env
+
+# служебные файлы
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
