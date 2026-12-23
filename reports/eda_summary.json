@@ -102,13 +102,16 @@
    "test": 15
   },
   "by_style": {
-   "formal": 18,
+   "formal": 14,
    "colloquial": 11,
    "typo": 8,
    "short": 6,
-   "long": 5,
-   "translit": 2
-  }
+   "entity": 6,
+   "long": 5
+  },
+  "deep": 8
  },
- "baseline_no_rag_validation": 0.486
+ "baseline_no_rag_validation": 0.486,
+ "baseline_full_correct_share": 0.2,
+ "baseline_manual_labels": 0.271
 }
