@@ -1,0 +1,114 @@
+{
+ "source": "@vibecoding_tg",
+ "first_post": "2021-12-27",
+ "last_post": "2026-12-23",
+ "messages": 4202,
+ "documents": 3546,
+ "skipped": {
+  "служебные": 1,
+  "без текста": 655
+ },
+ "tokenizer": "BAAI/bge-m3",
+ "tokens": 419288,
+ "tokens_median": 82.0,
+ "tokens_p05": 15.0,
+ "tokens_p95": 347.75,
+ "tokens_max": 1160,
+ "share_short_50": 0.3565,
+ "share_long_2000": 0.0,
+ "by_period": [
+  {
+   "period": "вайб-кодинг",
+   "документов": 2455,
+   "токенов": 379570,
+   "медиана": 120.0,
+   "короче_50": 0.134,
+   "доля токенов": 0.905
+  },
+  {
+   "period": "фронтенд",
+   "документов": 1091,
+   "токенов": 39718,
+   "медиана": 29.0,
+   "короче_50": 0.856,
+   "доля токенов": 0.095
+  }
+ ],
+ "junk_share": 0.056,
+ "junk_table": {
+  "emoji": 2202,
+  "word": 210887,
+  "special": 4432,
+  "tag": 1231,
+  "number": 7959,
+  "punct": 49853,
+  "url": 954
+ },
+ "exact_dup_groups": 158,
+ "exact_dup_extra": 488,
+ "near_dup_groups": 158,
+ "near_dup_extra": 476,
+ "dup_extra_total": 495,
+ "minhash": {
+  "num_perm": 128,
+  "threshold": 0.85,
+  "shingle": "3 символа",
+  "min_chars": 30
+ },
+ "clusters": {
+  "0": {
+   "documents": 103,
+   "words": "javascript, метод, функции, массива, значение, функция, возвращает, массив, foreach, элемента"
+  },
+  "1": {
+   "documents": 1183,
+   "words": "github, агентов, google, помощью, gemini, cursor, работает, агент, один, проект"
+  },
+  "2": {
+   "documents": 237,
+   "words": "codex, chatgpt, openai, лимиты, plus, astra, пользователей, work, доступ, пользователи"
+  },
+  "3": {
+   "documents": 53,
+   "words": "устанавливает, классом, элементов, мыши, использование, ссылок, изменение, курсора, наведении, отступов"
+  },
+  "4": {
+   "documents": 363,
+   "words": "модель, токенов, модели, deepseek, flash, параметров, opus, gemini, huggingface, моделей"
+  },
+  "5": {
+   "documents": 613,
+   "words": "claude, code, anthropic, github, skills, работает, codex, skill, автоматически, сессии"
+  },
+  "6": {
+   "documents": 155,
+   "words": "html, используется, тега, использование, используются, формы, странице, атрибут, отображения, создает"
+  },
+  "7": {
+   "documents": 42,
+   "words": "создание, создает, классом, экрана, ширине, пикселей, медиазапросов, menu, mobile, отображает"
+  }
+ },
+ "golden": {
+  "total": 50,
+  "by_type": {
+   "factual": 15,
+   "multi": 15,
+   "abstract": 10,
+   "negative": 10
+  },
+  "by_split": {
+   "validation": 35,
+   "test": 15
+  },
+  "by_style": {
+   "formal": 18,
+   "colloquial": 11,
+   "typo": 8,
+   "short": 6,
+   "long": 5,
+   "translit": 2
+  }
+ },
+ "baseline_no_rag_validation": 0.486
+}
