@@ -1,0 +1,6 @@
+,recall@5,recall@5,recall@5,recall@5,recall@5,mrr@10,mrr@10,mrr@10,mrr@10,mrr@10,цитата@5,цитата@5,цитата@5,цитата@5,цитата@5
+,чанкер Sentence 128,parent 256 / child 32,parent 256 / child 64,parent 512 / child 64,parent 512 / child 128,чанкер Sentence 128,parent 256 / child 32,parent 256 / child 64,parent 512 / child 64,parent 512 / child 128,чанкер Sentence 128,parent 256 / child 32,parent 256 / child 64,parent 512 / child 64,parent 512 / child 128
+type,,,,,,,,,,,,,,,
+abstract,0.405,0.286,0.321,0.321,0.405,0.525,0.467,0.592,0.592,0.525,,,,,
+factual,0.9,0.9,1.0,1.0,0.9,0.9,0.864,1.0,1.0,0.9,0.923,0.92,1.0,1.0,0.929
+multi,0.864,0.682,0.773,0.773,0.864,0.864,0.773,0.818,0.818,0.864,0.747,0.663,0.774,0.774,0.863
