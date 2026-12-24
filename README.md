@@ -17,7 +17,7 @@
 |---|---|---|---|
 | 1 | Корпус и золотой набор | `kt1` | `notebooks/kt1_corpus_golden.ipynb` |
 | 2 | Предобработка, чанкинг и метаданные | `kt2` | `notebooks/kt2_preprocessing_chunking.ipynb` |
-| 3 | Векторная база, эмбеддинги, sparse/dense/hybrid поиск | `kt3` | |
+| 3 | Векторная база, эмбеддинги, sparse/dense/hybrid поиск | `kt3` | `notebooks/kt3_vector_hybrid_search.ipynb` |
 | 4 | Трансформация запросов и реранкинг | `kt4` | |
 | 5 | Генерация, оценка качества и продвинутый RAG | `kt5` | |
 
@@ -40,6 +40,15 @@
 - Таблицы всех экспериментов: `reports/kt2/`.
 - Блокнот в Colab: https://colab.research.google.com/drive/1WpZ2PyS_H7EgfNwRfxaTY_jOD8AXweu8
 
+## Результаты КТ3
+
+- Выбор для КТ4: `multilingual-e5-base`, Qdrant с точным поиском, BM25 с леммами (k1=2,0, b=0,5), взвешенная сумма с alpha=0,5.
+- Recall@5 на validation: BM25 — 0,804, dense — 0,768, hybrid — 0,842. В КТ2 с BGE-M3 было 0,762.
+- Recall@5 на test: 0,814. В КТ2 было 0,611.
+- HNSW на 4864 чанках не даёт прироста качества и занимает в 6 раз больше RAM при индексировании.
+- Таблицы и графики: `reports/kt3/`.
+- Блокнот в Colab: https://colab.research.google.com/drive/1k9V9NQ-mpmPa3jtWo9JyCRTq4srq_5nJ
+
 ## Структура
 
 ```text
@@ -48,5 +57,6 @@ data/sample/    выборка корпуса: 30 документов
 golden/         золотой набор: validation, test и отклонённые вопросы
 reports/        КТ1: сводка EDA, журнал генерации, кандидаты и baseline
 reports/kt2/    КТ2: таблицы экспериментов и выбор для КТ3
+reports/kt3/    КТ3: индексы, модели, BM25, hybrid и выбор для КТ4
 requirements.txt  версии пакетов из запуска в Colab
 ```
