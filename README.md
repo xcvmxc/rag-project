@@ -18,7 +18,7 @@
 | 1 | Корпус и золотой набор | `kt1` | `notebooks/kt1_corpus_golden.ipynb` |
 | 2 | Предобработка, чанкинг и метаданные | `kt2` | `notebooks/kt2_preprocessing_chunking.ipynb` |
 | 3 | Векторная база, эмбеддинги, sparse/dense/hybrid поиск | `kt3` | `notebooks/kt3_vector_hybrid_search.ipynb` |
-| 4 | Трансформация запросов и реранкинг | `kt4` | |
+| 4 | Трансформация запросов и реранкинг | `kt4` | `notebooks/kt4_query_rerank.ipynb` |
 | 5 | Генерация, оценка качества и продвинутый RAG | `kt5` | |
 
 Каждая контрольная точка — отдельная ветка и отдельный Pull Request в `main`.
@@ -49,6 +49,15 @@
 - Таблицы и графики: `reports/kt3/`.
 - Блокнот в Colab: https://colab.research.google.com/drive/1k9V9NQ-mpmPa3jtWo9JyCRTq4srq_5nJ
 
+## Результаты КТ4
+
+- Выбор для КТ5: поиск из КТ3 без трансформации запроса и без реранкера.
+- NDCG@5 на validation: baseline — 0,819, с LLM-реранкером — 0,837, с cross-encoder — 0,773.
+- Recall@5 на validation ни одна конфигурация не подняла выше 0,842.
+- Медиана времени запроса: baseline — 30 мс, с cross-encoder — 140 мс, с LLM-реранкером — 1,1 с.
+- Таблицы и графики: `reports/kt4/`.
+- Блокнот в Colab: https://colab.research.google.com/drive/1Uev-zMVrMtcCo_WUKwMyduwPihNGDyma
+
 ## Структура
 
 ```text
@@ -58,5 +67,6 @@ golden/         золотой набор: validation, test и отклонён�
 reports/        КТ1: сводка EDA, журнал генерации, кандидаты и baseline
 reports/kt2/    КТ2: таблицы экспериментов и выбор для КТ3
 reports/kt3/    КТ3: индексы, модели, BM25, hybrid и выбор для КТ4
+reports/kt4/    КТ4: multi-query, реранкеры, время по этапам и выбор для КТ5
 requirements.txt  версии пакетов из запуска в Colab
 ```
