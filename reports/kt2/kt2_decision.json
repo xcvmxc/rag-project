@@ -1,0 +1,14 @@
+{
+ "preprocessing": {
+  "markup": "имена тегов остаются, скобки и повторяющиеся строки убраны",
+  "unicode": "NFKC",
+  "emoji": "удалены",
+  "urls": "без изменений",
+  "dedup": "точные копии и MinHash 0.85"
+ },
+ "chunker": "Sentence 128",
+ "metadata": "нет",
+ "llm_processing": "нет",
+ "documents": 3025,
+ "chunks": 4864
+}

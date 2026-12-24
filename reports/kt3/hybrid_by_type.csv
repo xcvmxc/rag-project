@@ -1,0 +1,6 @@
+,recall@5,recall@5,recall@5,ndcg@5,ndcg@5,ndcg@5,mrr,mrr,mrr
+type,abstract,factual,multi,abstract,factual,multi,abstract,factual,multi
+BM25,0.429,1.0,0.864,0.383,1.0,0.833,0.429,1.0,0.932
+dense,0.357,1.0,0.818,0.355,1.0,0.781,0.505,1.0,0.894
+RRF,0.488,1.0,0.909,0.453,1.0,0.862,0.571,1.0,0.955
+"взвешенная, alpha=0.5",0.44,1.0,0.955,0.453,1.0,0.889,0.643,1.0,0.955
