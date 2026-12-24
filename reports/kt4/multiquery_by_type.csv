@@ -1,0 +1,6 @@
+,baseline,baseline,multi-query,multi-query
+,recall@5,ndcg@5,recall@5,ndcg@5
+type,,,,
+abstract,0.44,0.453,0.44,0.439
+factual,1.0,1.0,1.0,1.0
+multi,0.955,0.889,0.955,0.883

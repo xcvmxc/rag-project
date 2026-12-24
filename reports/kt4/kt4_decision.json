@@ -1,0 +1,22 @@
+{
+ "retrieval": {
+  "chunks": "КТ2: Sentence 128",
+  "vector_db": "Qdrant v1.21.0",
+  "index": "Flat",
+  "model": "intfloat/multilingual-e5-base",
+  "sparse": {
+   "tokens": "леммы pymorphy3",
+   "k1": 2.0,
+   "b": 0.5
+  },
+  "fusion": {
+   "method": "weighted",
+   "alpha": 0.5,
+   "rrf_k": null,
+   "depth": 50
+  }
+ },
+ "pipeline": "baseline",
+ "transform": null,
+ "rerank": null
+}
